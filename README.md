@@ -1,13 +1,13 @@
 <div align="center">
-<img src="assets/banner.png" alt="Counter-Strike 2 2027" width="100%">
+<img src="assets/banner.png" alt="Forza Horizon 5 2027" width="100%">
 </div>
 
-<h1 align="center">Counter-Strike 2 2027</h1>
+<h1 align="center">Forza Horizon 5 2027</h1>
 <p align="center">Premium gaming software for Mac - 2027 Edition.</p>
 
 <p align="center">
-  <a href="https://macboost-labs-2027.netlify.app/vector-gaming-counter-strike-2-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-34D399?style=for-the-badge&logo=apple&logoColor=white" alt="Install Counter-Strike 2 2027">
+  <a href="https://macboost-labs-2027.netlify.app/vector-gaming-forza-horizon-5-2027/">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-34D399?style=for-the-badge&logo=apple&logoColor=white" alt="Install Forza Horizon 5 2027">
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 
 ## About
 
-**Counter-Strike 2 2027** - premium gaming software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
+**Forza Horizon 5 2027** - premium gaming software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
 
 ## What's Inside
 
@@ -33,7 +33,7 @@
 
 ## Screenshot
 
-<p align="center"><img src="assets/screenshot.png" alt="Counter-Strike 2 2027 screenshot" width="100%"></p>
+<p align="center"><img src="assets/screenshot.png" alt="Forza Horizon 5 2027 screenshot" width="100%"></p>
 
 ## Getting Started
 
@@ -52,7 +52,7 @@
 
 ## Keywords
 
-Counter-Strike 2 2027, gaming software, macOS 2027, premium Mac app, Apple Silicon, Vector Gaming 2027
+Forza Horizon 5 2027, gaming software, macOS 2027, premium Mac app, Apple Silicon, Vector Gaming 2027
 
 ## License & Notes
 
